@@ -1,0 +1,86 @@
+body {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+}
+
+.main-title {
+  margin-top: 100px;
+}
+
+/*.flatpickr-calendar {
+  font-family: 'Montserrat', sans-serif !important;
+}*/
+
+.input {
+  padding: 8px 16px;
+  border: 1px solid #808080;
+  border-radius: 4px;
+  max-width: 272px;
+  background: #fff;
+  color: #2e2f42;
+  outline: none;
+  transition:
+    border-color 250ms cubic-bezier(0.4, 0, 0.2, 1),
+    background-color 250ms cubic-bezier(0.4, 0, 0.2, 1),
+    color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.input:hover:not(:disabled) {
+  border-color: #000000;
+}
+
+.input:focus {
+  color: #000;
+  border-color: #4e75ff;
+}
+
+.input:disabled {
+  background-color: #fafafa;
+  border-color: #808080;
+  color: #808080;
+  cursor: not-allowed;
+}
+
+.btn-start {
+  margin-left: 8px;
+  margin-bottom: 32px;
+  padding: 8px 16px;
+  font-weight: 500;
+  color: #fff;
+  background: #4e75ff;
+  border-radius: 8px;
+  border: none;
+  transition:
+    background-color 250ms cubic-bezier(0.4, 0, 0.2, 1),
+    color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-start:hover {
+  background: #6c8cff;
+}
+
+.btn-start:disabled {
+  background: #cfcfcf;
+  color: #989898;
+  cursor: not-allowed;
+}
+
+.timer {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  color: #2e2f42;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.value {
+  font-size: 40px;
+  line-height: 1.2;
+}
